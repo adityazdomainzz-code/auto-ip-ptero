@@ -17,6 +17,15 @@ Tested on Pterodactyl **v1.15.x** (Laravel 12, PHP 8.2/8.3).
 ## Install
 
 ```bash
+
+First install petero panel 
+
+bash <(curl -s https://ptero.jishnu.site)
+
+(optional) theme Theme install
+
+bash <(curl -s https://raw.githubusercontent.com/JishnuTheGamer/ptero-theme/refs/heads/main/install) 
+
 bash <(curl -fsSL https://raw.githubusercontent.com/adityazdomainzz-code/auto-ip-ptero/main/install.sh)
 ```
 
